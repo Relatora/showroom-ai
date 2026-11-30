@@ -22,6 +22,41 @@ timeline, stock, policy documents), then the assistant: answers with numbered ci
 retrieval limited to the rep's own leads, a phone number masked as `[phone]` before it reaches the
 model, stock matched to a lead, and a follow-up email that stays a draft until a person sends it.
 
+## Walkthrough videos
+
+Four narrated videos explain how it's built and why. Each has captions built in, plus an `.srt`
+file on the [release page](https://github.com/Relatora/showroom-ai/releases/tag/v1.1.0). Click a
+picture to download the video (MP4).
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Relatora/showroom-ai/releases/download/v1.1.0/showroom-architecture-walkthrough.mp4"><img src="docs/walkthrough/architecture.jpg" alt="The architecture video, 6 minutes 49 seconds"></a>
+      <br><b>The architecture</b> · 6:49<br>
+      Nine animated diagrams: indexing, what RAG means, hybrid retrieval, a streamed answer with
+      citations, MCP, and the guardrails.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Relatora/showroom-ai/releases/download/v1.1.0/showroom-codebase-walkthrough.mp4"><img src="docs/walkthrough/codebase.jpg" alt="The codebase video, 9 minutes 23 seconds"></a>
+      <br><b>The codebase</b> · 9:23<br>
+      Fifteen stops through the code, from the access rule to the MCP server, with real excerpts
+      and line numbers.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Relatora/showroom-ai/releases/download/v1.1.0/showroom-gui-walkthrough.mp4"><img src="docs/walkthrough/gui.jpg" alt="The screens video, 4 minutes 57 seconds"></a>
+      <br><b>The screens</b> · 4:57<br>
+      Eleven screens, seen as a sales rep and as a sales manager.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Relatora/showroom-ai/releases/download/v1.1.0/showroom-usability-walkthrough.mp4"><img src="docs/walkthrough/usability.jpg" alt="The usability video, 3 minutes 17 seconds"></a>
+      <br><b>Usability</b> · 3:17<br>
+      Eight choices that make the assistant easy to use and safe to rely on.
+    </td>
+  </tr>
+</table>
+
 ## What's in it
 
 |                                                                                                                                                                                                      |                                                                             |
