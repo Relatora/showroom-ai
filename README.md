@@ -24,20 +24,21 @@ model, stock matched to a lead, and a follow-up email that stays a draft until a
 
 ## Walkthrough videos
 
-Four narrated videos explain how it's built and why. Each has captions built in, plus an `.srt`
-file on the [release page](https://github.com/Relatora/showroom-ai/releases/tag/v1.1.0). Click a
-picture to download the video (MP4).
+Four narrated videos explain how it's built and why, with captions. Click a picture to watch it
+on YouTube, or play them in order as a [playlist](https://www.youtube.com/playlist?list=PLDhzfdwrq9gs).
+To watch offline, download the MP4s and `.srt` captions from the
+[v1.1.0 release](https://github.com/Relatora/showroom-ai/releases/tag/v1.1.0).
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Relatora/showroom-ai/releases/download/v1.1.0/showroom-architecture-walkthrough.mp4"><img src="docs/walkthrough/architecture.jpg" alt="The architecture video, 6 minutes 49 seconds"></a>
+      <a href="https://youtu.be/CunOErm4ZYc"><img src="docs/walkthrough/architecture.jpg" alt="The architecture video, 6 minutes 49 seconds"></a>
       <br><b>The architecture</b> · 6:49<br>
       Nine animated diagrams: indexing, what RAG means, hybrid retrieval, a streamed answer with
       citations, MCP, and the guardrails.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Relatora/showroom-ai/releases/download/v1.1.0/showroom-codebase-walkthrough.mp4"><img src="docs/walkthrough/codebase.jpg" alt="The codebase video, 9 minutes 23 seconds"></a>
+      <a href="https://youtu.be/7tlJzMWcdm8"><img src="docs/walkthrough/codebase.jpg" alt="The codebase video, 9 minutes 23 seconds"></a>
       <br><b>The codebase</b> · 9:23<br>
       Fifteen stops through the code, from the access rule to the MCP server, with real excerpts
       and line numbers.
@@ -45,12 +46,12 @@ picture to download the video (MP4).
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Relatora/showroom-ai/releases/download/v1.1.0/showroom-gui-walkthrough.mp4"><img src="docs/walkthrough/gui.jpg" alt="The screens video, 4 minutes 57 seconds"></a>
+      <a href="https://youtu.be/7SrWngzkabE"><img src="docs/walkthrough/gui.jpg" alt="The screens video, 4 minutes 57 seconds"></a>
       <br><b>The screens</b> · 4:57<br>
       Eleven screens, seen as a sales rep and as a sales manager.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Relatora/showroom-ai/releases/download/v1.1.0/showroom-usability-walkthrough.mp4"><img src="docs/walkthrough/usability.jpg" alt="The usability video, 3 minutes 17 seconds"></a>
+      <a href="https://youtu.be/wuuTWJUD7zE"><img src="docs/walkthrough/usability.jpg" alt="The usability video, 3 minutes 17 seconds"></a>
       <br><b>Usability</b> · 3:17<br>
       Eight choices that make the assistant easy to use and safe to rely on.
     </td>
