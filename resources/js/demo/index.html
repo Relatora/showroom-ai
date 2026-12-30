@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="robots" content="noindex" />
+        <title>Showroom AI demo</title>
+        <!--
+            A link here can say which theme the visitor came from (?theme=dark), so a dark page
+            never opens a bright one. Runs before anything is painted.
+        -->
+        <script>
+            try {
+                localStorage.length;
+            } catch {
+                // Storage is blocked, and the app expects it. Remember things until the page closes.
+                const kept = new Map();
+
+                Object.defineProperty(window, 'localStorage', {
+                    value: {
+                        getItem: (key) => kept.get(key) ?? null,
+                        setItem: (key, value) => kept.set(key, String(value)),
+                        removeItem: (key) => kept.delete(key),
+                    },
+                });
+            }
+
+            try {
+                const url = new URL(location.href);
+                const theme = url.searchParams.get('theme');
+
+                if (theme === 'light' || theme === 'dark') {
+                    localStorage.setItem('appearance', theme);
+                }
+
+                if (theme !== null) {
+                    url.searchParams.delete('theme');
+                    history.replaceState(history.state, '', url);
+                }
+            } catch {
+                // Storage is full. The theme below falls back to the device's.
+            }
+
+            (() => {
+                let chosen = null;
+
+                try {
+                    chosen = localStorage.getItem('appearance');
+                } catch {
+                    // As above.
+                }
+
+                const dark =
+                    chosen === 'dark' ||
+                    (chosen !== 'light' &&
+                        matchMedia('(prefers-color-scheme: dark)').matches);
+
+                document.documentElement.classList.toggle('dark', dark);
+            })();
+        </script>
+        <style>
+            html {
+                background-color: oklch(0.965 0.005 230);
+            }
+
+            html.dark {
+                background-color: oklch(0.22 0.012 240);
+            }
+        </style>
+        <link
+            rel="icon"
+            href="../../../public/favicon.svg"
+            type="image/svg+xml"
+        />
+    </head>
+    <body class="font-sans antialiased">
+        <div id="tour"></div>
+        <div id="app"></div>
+        <script type="module" src="./main.ts"></script>
+    </body>
+</html>

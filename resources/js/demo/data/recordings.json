@@ -1,0 +1,145 @@
+{
+    "answers": [
+        {
+            "question": "How long is a trade-in appraisal good for?",
+            "sources": [
+                {
+                    "chunk": 53
+                },
+                {
+                    "chunk": 52
+                },
+                {
+                    "chunk": 54
+                },
+                {
+                    "chunk": 55
+                },
+                {
+                    "chunk": 51
+                }
+            ],
+            "answer": "- A written trade-in offer is valid for 7 days or 500 additional kilometres, whichever comes first [1]. After that, the vehicle must be re-appraised. Offers are tied to the condition at appraisal; new damage, warning lights, or missing equipment void the offer.",
+            "timing": {
+                "retrieval_ms": 50,
+                "first_token_ms": 1584,
+                "total_ms": 5113
+            }
+        },
+        {
+            "question": "Can a customer take a car home overnight?",
+            "sources": [
+                {
+                    "chunk": 49
+                },
+                {
+                    "chunk": 12
+                },
+                {
+                    "chunk": 19
+                },
+                {
+                    "chunk": 9
+                },
+                {
+                    "chunk": 8
+                }
+            ],
+            "answer": "- A customer can take a car home overnight if the vehicle is in the Negotiation stage and is a hot lead, the sales manager approves, and the vehicle is not under $25,000 or a new model in its first month of release [1]. The customer must sign an overnight agreement, provide insurance details, and return the vehicle by 10 a.m. the next day.",
+            "timing": {
+                "retrieval_ms": 128,
+                "first_token_ms": 592,
+                "total_ms": 11000
+            }
+        },
+        {
+            "question": "What does the certified pre-owned warranty cover?",
+            "sources": [
+                {
+                    "chunk": 1
+                },
+                {
+                    "chunk": 2
+                },
+                {
+                    "chunk": 4
+                },
+                {
+                    "chunk": 6
+                },
+                {
+                    "chunk": 32
+                }
+            ],
+            "answer": "- The certified pre-owned warranty covers 12 months or 20,000 km of comprehensive coverage [3]. Additionally, it includes the remainder of any manufacturer's powertrain warranty [3]. This can be upgraded to any Northgate Shield plan at a 15% discount [3].",
+            "timing": {
+                "retrieval_ms": 39,
+                "first_token_ms": 772,
+                "total_ms": 4408
+            }
+        },
+        {
+            "question": "How much range does an EV lose in winter?",
+            "user": 3,
+            "sources": [
+                {
+                    "chunk": 20
+                },
+                {
+                    "lead": 58,
+                    "type": "activity",
+                    "heading": "Timeline: Camylle McLaughlin",
+                    "content": "Note on Nov 14, 2026: Lead came in via Walk-in. Curious about EVs but worried about winter range. Around $53,000."
+                },
+                {
+                    "lead": 21,
+                    "type": "activity",
+                    "heading": "Timeline: Georgiana Rau",
+                    "content": "Note on Nov 9, 2026: Lead came in via Phone. Curious about EVs but worried about winter range. Around $50,000."
+                },
+                {
+                    "chunk": 19
+                },
+                {
+                    "lead": 96,
+                    "type": "activity",
+                    "heading": "Timeline: Amy McKenzie",
+                    "content": "Note on Oct 6, 2026: Lead came in via Marketplace. Curious about EVs but worried about winter range. Around $67,000."
+                }
+            ],
+            "answer": "- An EV can lose 20% to 30% of its range in a Canadian winter, and up to 40% on very cold days below minus 20°C [1]. This information might be useful for leads like Camylle McLaughlin and Georgiana Rau, who are curious about EVs but concerned about winter range [2][3].",
+            "timing": {
+                "retrieval_ms": 80,
+                "first_token_ms": 354,
+                "total_ms": 4150
+            }
+        }
+    ],
+    "matches": {
+        "49": {
+            "matches": [
+                {
+                    "vehicle": 35,
+                    "fit": "strong",
+                    "reason": "The 2026 Subaru Outback Touring has all-wheel drive and can tow up to 2,700 lb, perfect for your weekend trips to the cottage."
+                },
+                {
+                    "vehicle": 2,
+                    "fit": "good",
+                    "reason": "The 2023 Toyota RAV4 Hybrid Limited offers all-wheel drive and can tow 1,750 lb, making it a solid choice for your needs."
+                }
+            ],
+            "ms": 9310
+        }
+    },
+    "drafts": [
+        {
+            "lead": 49,
+            "vehicles": [
+                35
+            ],
+            "text": "Hi Queen,\n\nThanks for rescheduling your visit with us. I hope you’re settling into your work trip well. I wanted to follow up on your interest in a vehicle that suits your needs, especially since you mentioned the 2022 Subaru Crosstrek Sport (S1037) is a good fit. Given your requirement for AWD and your budget, I think the 2026 Subaru Outback Touring might be even better. It has all the features you need, including AWD, and it’s brand new at $42,890. Perfect for those weekend drives to the cottage!\n\nWould you be available for a test drive this week? I’d love to show you around and answer any questions you might have.\n\nLooking forward to hearing from you soon.\n\nBest regards,\nMarcus Chen\nNorthgate Motors",
+            "total_ms": 10189
+        }
+    ]
+}

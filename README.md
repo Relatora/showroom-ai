@@ -206,6 +206,12 @@ Pint, Larastan (level 7), Pest, ESLint, Prettier, vue-tsc and a production build
 Actions isn't available on this account, so the gate runs locally before every merge. Tests
 never call a real model: embeddings and agents are faked.
 
+### The guided demo
+
+`npm run demo:dev` runs the real screens with sample data and no backend at all: no PHP, database
+or model. It's a four-step tour with recorded AI answers, built to be hosted for free.
+[ADR-006](docs/adr/006-browser-only-online-demo.md) explains what's real in it and what's recorded.
+
 ## Docs
 
 | Doc                                   | What it's for                                                   |

@@ -36,6 +36,10 @@ if $run_js; then
 
     step "Frontend: production build"
     npm run build
+
+    step "Demo: pages match the real server, and it builds"
+    npm run demo:test
+    npm run demo:build
 fi
 
 printf '\n\033[1;32m✔ All checks passed\033[0m\n'

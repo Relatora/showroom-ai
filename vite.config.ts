@@ -73,6 +73,7 @@ export default defineConfig({
             'tailwind.config.js',
             'resources/js/actions/**',
             'resources/js/components/ui/*',
+            'resources/js/demo/generated/**',
             'resources/js/routes/**',
             'resources/js/wayfinder/**',
         ],
@@ -92,6 +93,10 @@ export default defineConfig({
             '.github/**',
             'composer.json',
             'resources/js/components/ui/*',
+            // Copied from Wayfinder's output, and exported from the real app.
+            'resources/js/demo/generated/**',
+            'resources/js/demo/data/**',
+            'resources/js/demo/tests/*.json',
             'resources/views/mail/*',
             // Written by `php artisan showroom:eval --write`; reformatting it would make every
             // eval run show up as a diff.

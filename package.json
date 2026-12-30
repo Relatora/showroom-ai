@@ -9,6 +9,9 @@
         "dev": "vp dev",
         "check": "vp check",
         "check:fix": "vp check --fix",
+        "demo:dev": "vp dev --config vite.demo.config.ts",
+        "demo:build": "vp build --config vite.demo.config.ts",
+        "demo:test": "vp test --config vite.demo.config.ts",
         "types:check": "vue-tsc --noEmit",
         "ci": "bash scripts/ci.sh"
     },
